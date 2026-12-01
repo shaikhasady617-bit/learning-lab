@@ -1,7 +1,10 @@
 langchain
-langchain_community
+langchain-community
 python-dotenv 
 pypdf
 langchain-text-splitters
 langchain-chroma
 langchain-ollama
+langchain-google-genai
+langchain-classic
+langchain-core
