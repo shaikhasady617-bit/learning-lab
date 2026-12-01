@@ -3,3 +3,5 @@ langchain_community
 python-dotenv 
 pypdf
 langchain-text-splitters
+langchain-chroma
+langchain-ollama
