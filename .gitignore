@@ -3,3 +3,7 @@ __pycache__/
 .env
 chroma_db/
 chroma_db_v2/
+venv/
+.env
+__pycache__/
+*.pyc
